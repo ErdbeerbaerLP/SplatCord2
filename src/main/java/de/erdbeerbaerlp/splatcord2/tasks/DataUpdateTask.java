@@ -63,7 +63,7 @@ public class DataUpdateTask extends TimerTask {
             Main.splatoon1PretendoStatus = false;
         }
         try {
-            Main.s1splatfestSplatfestival = BossFileUtil.getFestByml("https://nptsapp.spfn.net/p01/tasksheet/1/zvGSM4kOrXpkKnpT/optdat2?c=US&l=en");
+            Main.s1splatfestSplatfestival = BossFileUtil.getFestByml("https://nptsapp.spfn.cc/p01/tasksheet/1/zvGSM4kOrXpkKnpT/optdat2?c=US&l=en");
             Main.splatoon1SplatfestivalStatus = true;
         } catch (Exception e) {
             System.err.println("Failed loading splatoon 1 splatfests from splatfestival!");
